@@ -114,7 +114,9 @@ input#query:focus, input#query:focus-visible{outline:2px solid #000!important;ou
 /* Відкритий дропдаун у стилі savelife.in.ua: сіра панель, пункти великими літерами,
    вибраний пункт — чорний, наведення — темніше сіре */
 [data-select-menu]{background:#f2f2f2!important;border:0!important;border-radius:0!important;box-shadow:none!important;
-  padding:8px!important;margin-top:4px!important}
+  padding:8px!important;margin:0!important;
+  /* завжди відкривати під полем, без перевертання вгору */
+  position:absolute!important;inset:100% auto auto 0!important;transform:none!important;width:100%!important}
 [data-select-menu] [x-ref="items"]{border-radius:0!important}
 [data-select-menu] .item{display:flex;align-items:center;min-height:40px;padding:0 8px!important;border-radius:0!important;
   background:transparent!important;color:#000!important;font-family:var(--sl-display)!important;font-stretch:condensed;
