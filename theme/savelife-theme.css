@@ -108,3 +108,5 @@ label.sl-select-label{display:block}
 input#query{background:#f2f2f2!important;border:0!important;border-radius:0!important;box-shadow:none!important;
   height:40px!important;padding:0 16px!important;font-family:var(--sl-display)!important;font-stretch:condensed;
   font-weight:400!important;font-size:16px!important;color:#7a7a7a!important;text-transform:uppercase}
+input#query, input#query:disabled{background-color:#f2f2f2!important;opacity:1!important}
+input#query:focus, input#query:focus-visible{outline:2px solid #000!important;outline-offset:-2px;box-shadow:none!important}
