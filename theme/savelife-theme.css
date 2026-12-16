@@ -1,0 +1,59 @@
+/* Стилізація неофіційної демо-копії під візуальну мову savelife.in.ua.
+   Кольори й правила взято з публічних стилів сайту (app.min.css).
+   Шрифт Laqonic — комерційний, тому файли шрифту тут НЕ підключені:
+   він підхопиться, лише якщо встановлений у системі, інакше Helvetica Neue / Arial. */
+:root{
+  --sl-green:#5b7742; --sl-green-hover:#425730; --sl-black:#000; --sl-white:#fff;
+  --sl-text:#2c2c2c; --sl-gray-bg:#f3f3f3; --sl-gray-border:#e6e6e6; --sl-muted:#787676;
+  --sl-footer:#2c2c2c;
+  --sl-display:"Laqonic 4F Unicase","Laqonic","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --sl-body:"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+body{font-family:var(--sl-body)!important;color:var(--sl-text)!important;background:#fff!important}
+a{color:var(--sl-green)}
+a:hover{color:var(--sl-green-hover)}
+
+/* Шапка */
+nav[data-navbar]{border-bottom:2px solid var(--sl-black)!important;box-shadow:none!important;position:relative!important;top:auto!important}
+nav[data-navbar] .logo{height:44px;width:auto}
+nav[data-navbar] nav a{color:var(--sl-black)!important}
+nav[data-navbar] nav a:hover{color:var(--sl-green)!important}
+
+/* Заголовки */
+h1,h2,h3,h4,h5,.tw-text-3xl{font-family:var(--sl-display)!important;color:var(--sl-black)!important;letter-spacing:-.011em}
+h1{text-transform:uppercase;font-weight:600!important;font-size:clamp(32px,4vw,48px)!important;line-height:1.05!important}
+h1 + h4{font-family:var(--sl-body)!important;font-weight:400!important;font-size:18px!important;line-height:1.5!important;color:var(--sl-text)!important;max-width:820px}
+
+/* Картки вакансій та бокові панелі */
+#results .tw-rounded, .tw-shadow, .tw-card, aside .tw-border, .tw-border.tw-rounded{
+  border:2px solid var(--sl-black)!important;border-radius:0!important;box-shadow:none!important}
+#results .tw-rounded:hover{background:var(--sl-gray-bg)!important;box-shadow:none!important}
+#results h4, #results h4 a{font-family:var(--sl-display)!important;text-transform:uppercase;font-weight:600!important;font-size:20px!important;color:var(--sl-black)!important}
+#results h4 a:hover{color:var(--sl-green)!important}
+.tw-text-neutral-dark-60,.tw-text-neutral-dark-80{color:var(--sl-muted)!important}
+.tw-divide-y > * + *{border-color:var(--sl-black)!important}
+
+/* Кнопки: основна — зелена з чорною рамкою, як на офіційному сайті */
+a[data-cy="career_job_apply_action"], .tw-btn-primary, .tw-bg-primary{
+  background:var(--sl-green)!important;color:var(--sl-white)!important;border:2px solid var(--sl-black)!important;
+  border-radius:0!important;font-family:var(--sl-display)!important;text-transform:uppercase;font-weight:500!important;
+  font-size:18px!important;letter-spacing:-.011em;box-shadow:none!important}
+a[data-cy="career_job_apply_action"]:hover, .tw-btn-primary:hover{background:var(--sl-green-hover)!important;opacity:1!important}
+/* Другорядні кнопки — біла «outlined» кнопка */
+button[data-slot="button"], .tw-btn:not(.tw-btn-primary){
+  background:var(--sl-white)!important;color:var(--sl-black)!important;border:2px solid var(--sl-black)!important;
+  border-radius:0!important;box-shadow:none!important;font-family:var(--sl-display)!important;text-transform:uppercase;font-weight:500!important}
+button[data-slot="button"]:hover{background:var(--sl-gray-border)!important}
+
+/* Поля форм (вимкнені) */
+.tw-form-control, input[type=search], select, textarea{border:2px solid var(--sl-black)!important;border-radius:0!important;background:#fff!important}
+.text-field-component{border:0!important}
+
+/* Пагінація */
+nav[aria-label="pager"] a, nav[aria-label="pager"] span, nav[aria-label="pager"] em{border-color:var(--sl-black)!important;border-radius:0!important;color:var(--sl-black)!important}
+nav[aria-label="pager"] .current, nav[aria-label="pager"] em{background:var(--sl-black)!important;color:#fff!important}
+
+/* Підвал — темний, як на savelife.in.ua */
+footer{background:var(--sl-footer)!important;color:#fff!important;margin-bottom:0!important;padding:20px 16px!important}
+footer a{color:#fff!important;text-decoration:underline}
+body > footer, footer{width:100%}
