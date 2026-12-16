@@ -118,7 +118,7 @@ input#query:focus, input#query:focus-visible{outline:2px solid #000!important;ou
 [data-select-menu] [x-ref="items"]{border-radius:0!important}
 [data-select-menu] .item{display:flex;align-items:center;min-height:40px;padding:0 8px!important;border-radius:0!important;
   background:transparent!important;color:#000!important;font-family:var(--sl-display)!important;font-stretch:condensed;
-  font-weight:700!important;font-size:16px!important;text-transform:uppercase;letter-spacing:-.01em}
+  font-weight:400!important;font-size:16px!important;text-transform:uppercase;letter-spacing:-.01em}
 [data-select-menu] .item *{font:inherit!important;color:inherit!important}
 [data-select-menu] .item:hover, [data-select-menu] .item:focus{background:#d4d4d4!important;outline:none}
 [data-select-menu] .item.tw-bg-neutral-light-10{background:#222!important;color:#fff!important}
