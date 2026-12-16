@@ -9,6 +9,9 @@
   --sl-display:"Laqonic 4F Unicase","Laqonic","Helvetica Neue",Helvetica,Arial,sans-serif;
   --sl-body:"Helvetica Neue",Helvetica,Arial,sans-serif;
 }
+/* Замість Inter від PeopleForce — Helvetica Neue на всіх текстах (іконки Font Awesome не чіпаємо) */
+:root{--font-family:"Helvetica Neue",Helvetica,Arial,sans-serif!important}
+body *:where(:not(i, svg, svg *, [class*="fa-"], [class^="fa"])){font-family:var(--sl-body)!important}
 body{font-family:var(--sl-body)!important;color:var(--sl-text)!important;background:#fff!important}
 a{color:var(--sl-green)}
 a:hover{color:var(--sl-green-hover)}
