@@ -52,9 +52,21 @@ button[data-slot="button"]:hover{background:var(--sl-gray-border)!important}
 .tw-form-control, input[type=search], select, textarea{border:2px solid var(--sl-black)!important;border-radius:0!important;background:#fff!important}
 .text-field-component{border:0!important}
 
-/* Пагінація */
-nav[aria-label="pager"] a, nav[aria-label="pager"] span, nav[aria-label="pager"] em{border-color:var(--sl-black)!important;border-radius:0!important;color:var(--sl-black)!important}
-nav[aria-label="pager"] .current, nav[aria-label="pager"] em{background:var(--sl-black)!important;color:#fff!important}
+/* Пагінація у стилі savelife.in.ua: окремі квадрати з сірою рамкою, активна — чорна */
+nav[aria-label="pager"] ul{gap:24px;flex-wrap:wrap;align-items:center}
+nav[aria-label="pager"] li > a, nav[aria-label="pager"] li > span{
+  display:flex!important;align-items:center;justify-content:center;min-width:38px;height:44px;padding:0 6px!important;margin:0!important;
+  border:2px solid #6f6f6f!important;border-radius:0!important;background:#fff!important;color:#6f6f6f!important;
+  font-family:var(--sl-display)!important;font-stretch:condensed;font-weight:700!important;font-size:24px!important;line-height:1!important;
+  text-decoration:none!important;box-shadow:none!important}
+nav[aria-label="pager"] li > a:hover{border-color:#000!important;color:#000!important}
+nav[aria-label="pager"] li > a[aria-current="page"]{background:#000!important;border-color:#000!important;color:#fff!important}
+nav[aria-label="pager"] li > span, nav[aria-label="pager"] li > a.tw-pointer-events-none{border-color:#c4c4c4!important;color:#c4c4c4!important}
+/* Тонкі шеврони замість трикутників */
+nav[aria-label="pager"] li > a i{display:none!important}
+nav[aria-label="pager"] li > a:has(i)::before{content:"";width:12px;height:12px;border:solid currentColor;border-width:0 0 2px 2px}
+nav[aria-label="pager"] li > a:has(.fa-caret-left)::before{transform:translateX(2px) rotate(45deg)}
+nav[aria-label="pager"] li > a:has(.fa-caret-right)::before{transform:translateX(-2px) rotate(-135deg)}
 
 /* Підвал — темний, як на savelife.in.ua */
 footer{background:var(--sl-footer)!important;color:#fff!important;margin-bottom:0!important;padding:20px 16px!important}
