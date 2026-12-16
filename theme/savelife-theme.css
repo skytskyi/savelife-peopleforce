@@ -110,3 +110,16 @@ input#query{background:#f2f2f2!important;border:0!important;border-radius:0!impo
   font-weight:400!important;font-size:16px!important;color:#7a7a7a!important;text-transform:uppercase}
 input#query, input#query:disabled{background-color:#f2f2f2!important;opacity:1!important}
 input#query:focus, input#query:focus-visible{outline:2px solid #000!important;outline-offset:-2px;box-shadow:none!important}
+
+/* Відкритий дропдаун у стилі savelife.in.ua: сіра панель, пункти великими літерами,
+   вибраний пункт — чорний, наведення — темніше сіре */
+[data-select-menu]{background:#f2f2f2!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:8px!important;margin-top:4px!important}
+[data-select-menu] [x-ref="items"]{border-radius:0!important}
+[data-select-menu] .item{display:flex;align-items:center;min-height:40px;padding:0 8px!important;border-radius:0!important;
+  background:transparent!important;color:#000!important;font-family:var(--sl-display)!important;font-stretch:condensed;
+  font-weight:700!important;font-size:16px!important;text-transform:uppercase;letter-spacing:-.01em}
+[data-select-menu] .item *{font:inherit!important;color:inherit!important}
+[data-select-menu] .item:hover, [data-select-menu] .item:focus{background:#d4d4d4!important;outline:none}
+[data-select-menu] .item.tw-bg-neutral-light-10{background:#222!important;color:#fff!important}
+[data-select-menu] .item, [data-select-menu] [x-ref="items"] > *{border:0!important}
