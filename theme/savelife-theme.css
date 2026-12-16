@@ -102,3 +102,9 @@ footer select.tw-form-select{height:40px!important;font-size:16px!important}
 
 /* Блок Filter починається на одному рівні з першою вакансією (на широких екранах) */
 @media (min-width:1024px){ .tw-sticky.tw-top-\[84px\]{margin-top:40px} }
+
+/* Поле Search — як дропдаун: підпис зверху, сіре поле без рамки, 40px */
+label.sl-select-label{display:block}
+input#query{background:#f2f2f2!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  height:40px!important;padding:0 16px!important;font-family:var(--sl-display)!important;font-stretch:condensed;
+  font-weight:400!important;font-size:16px!important;color:#7a7a7a!important;text-transform:uppercase}
