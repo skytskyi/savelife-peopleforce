@@ -78,7 +78,7 @@ body > footer, footer{width:100%}
   text-transform:uppercase;font-size:12px;line-height:1.2;color:var(--sl-black);margin:0 0 6px;letter-spacing:0}
 .input-control [x-ref="wrapper"], select.tw-form-select, select.tw-form-control{
   background:#f2f2f2!important;border:0!important;border-radius:0!important;box-shadow:none!important;
-  height:56px!important;padding:0 20px!important;cursor:default}
+  height:40px!important;min-height:40px!important;padding:0 16px!important;cursor:default}
 .input-control [x-ref="wrapper"]:hover{background:#ebebeb!important}
 .input-control input[x-ref="control"], select.tw-form-select, select.tw-form-control{
   font-family:var(--sl-display)!important;font-stretch:condensed;font-weight:700!important;text-transform:uppercase;
