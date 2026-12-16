@@ -53,10 +53,11 @@ button[data-slot="button"]:hover{background:var(--sl-gray-border)!important}
 .text-field-component{border:0!important}
 
 /* Пагінація у стилі savelife.in.ua: окремі квадрати з сірою рамкою, активна — чорна */
-nav[aria-label="pager"] ul{gap:12px;flex-wrap:wrap;align-items:center}
+nav[aria-label="pager"]{justify-content:center}
+nav[aria-label="pager"] ul{gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
 nav[aria-label="pager"] li > a, nav[aria-label="pager"] li > span{
   display:flex!important;align-items:center;justify-content:center;min-width:21px;height:24px;padding:0 4px!important;box-sizing:border-box;margin:0!important;
-  border:2px solid #6f6f6f!important;border-radius:0!important;background:#fff!important;color:#6f6f6f!important;
+  border:1px solid #6f6f6f!important;border-radius:0!important;background:#fff!important;color:#6f6f6f!important;
   font-family:var(--sl-display)!important;font-stretch:condensed;font-weight:700!important;font-size:14px!important;line-height:1!important;
   text-decoration:none!important;box-shadow:none!important}
 nav[aria-label="pager"] li > a:hover{border-color:#000!important;color:#000!important}
